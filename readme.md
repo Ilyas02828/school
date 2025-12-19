@@ -153,19 +153,7 @@ The Accountant focuses only on **financial matters**.
 
 ---
 
-## 📚 LIBRARIAN
 
-The Librarian manages the **school library**.
-
-### Librarian Can:
-
-* Add new books to the library.
-* Update book details.
-* Manage book availability and status.
-
-📌 Librarians do not have access to exams, fees, or student records.
-
----
 
 ## 👨‍🏫 TEACHER
 
@@ -246,9 +234,4 @@ If you need:
 
 ---
 
-If you want, I can also:
-✔ Rewrite this as a **PDF user manual**
-✔ Create a **short training guide** for school staff
-✔ Simplify it even more for **parents/students only**
 
-Just tell me 👍
