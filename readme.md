@@ -1,8 +1,14 @@
-## ** School Management System** 
+🏫 School Management System
 
-**School Management System** is developed for educational institutions like schools and colleges built on Laravel 11.
+School Management System is a web-based application developed for educational institutions such as schools and colleges, built on Laravel 11.
 
----
+🌐 Live Demo (Online Application)
+
+You can access the live, working version of the application here:
+
+🔗 Online App: https://school.asalat.co/
+
+This demo allows you to explore the system features, user roles, and overall workflow.
 
 ### **SCREENSHOTS** 
 
